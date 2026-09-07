@@ -20,4 +20,8 @@ The repository has no single application entry point. Pick one self-contained sc
 | Images and vision | `Image to Array.ipynb`, `Image Filtering.ipynb`, `edge detection.ipynb`, `entropy.py` |
 | Neural networks | `CNN.ipynb`, `Visualize NN.ipynb` |
 
+## Setup
+
+See [the environment setup guide](docs/setup.md) before opening a notebook with third-party imports.
+
 The files are educational examples. Treat output from public data sources, web lookups, and machine-learning notebooks as exploratory rather than production-ready results.
