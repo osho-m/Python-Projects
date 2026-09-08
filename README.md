@@ -24,4 +24,9 @@ The repository has no single application entry point. Pick one self-contained sc
 
 See [the environment setup guide](docs/setup.md) before opening a notebook with third-party imports.
 
+## Documentation
+
+- [Environment setup](docs/setup.md)
+- [Running scripts](docs/running-scripts.md)
+
 The files are educational examples. Treat output from public data sources, web lookups, and machine-learning notebooks as exploratory rather than production-ready results.
