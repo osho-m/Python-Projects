@@ -28,5 +28,6 @@ See [the environment setup guide](docs/setup.md) before opening a notebook with 
 
 - [Environment setup](docs/setup.md)
 - [Running scripts](docs/running-scripts.md)
+- [Notebook guide](docs/notebooks.md)
 
 The files are educational examples. Treat output from public data sources, web lookups, and machine-learning notebooks as exploratory rather than production-ready results.
