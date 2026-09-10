@@ -1,6 +1,6 @@
 # Python Projects
 
-A collection of small Python scripts and Jupyter notebooks for learning core language features, algorithms, statistics, computer vision, and introductory machine learning.
+Pick a Python exercise by topic, from algorithms and statistics to computer vision and machine learning.
 
 ## Start here
 
