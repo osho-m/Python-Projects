@@ -13,6 +13,18 @@ This repository preserves learning examples written against a range of Python-pa
 | `Chatbot with Python.ipynb` | Uses NLTK chat utilities and may require NLTK resource downloads. |
 | `wiki_data.py` | Uses the public Wikipedia service, so network availability and current page titles affect its output. |
 
+## Repeating the bias and variance experiment
+
+[Bias and Variance](../Bias%20and%20Variance.ipynb) predicts `G3` from five other columns. If pandas rejects the second positional argument in `data.drop([predict], 1)`, replace the feature selection in a copy of the notebook with
+
+```python
+x = data.drop(columns=[predict]).to_numpy()
+y = data[predict].to_numpy()
+assert x.shape == (len(y), 5)
+```
+
+The notebook splits the rows twice. The second split replaces the arrays passed to `bias_variance_decomp`. Set `random_state=123` in both `train_test_split` calls to keep the same students in the test set. The existing `random_seed=123` only controls the later decomposition.
+
 ## Practical approach
 
 1. Start with a current virtual environment and install only the packages the chosen file imports.
