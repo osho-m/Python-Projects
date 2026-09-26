@@ -21,6 +21,8 @@ Open notebooks with JupyterLab from the repository root. Run cells in order beca
 4. Run all cells from the top. If you change a parameter, restart the kernel and rerun to avoid stale variables.
 5. Save experiments under a new notebook name so the original learning example stays intact.
 
-## Outputs and data
+## Supply your own images
 
-Notebook outputs may reflect the package version, remote data, or local files available at the time of execution. Record those inputs when you share an output or compare two runs.
+[Image to Array](../Image%20to%20Array.ipynb) and [Image Filtering](../Image%20Filtering.ipynb) both open `original.png`. Put a PNG beside the notebooks. If you rename the file, update both `Image.open` and `load_img` in the array example.
+
+[Edge detection](../edge%20detection.ipynb) reads `7993747.png`. Try a photo of a rectangular page against a contrasting background. If `img.shape` fails, check the path and confirm `cv2.imread` returned an image. If `target.shape` fails instead, inspect the contours. The loop only assigns `target` when it finds a polygon with four corners.
