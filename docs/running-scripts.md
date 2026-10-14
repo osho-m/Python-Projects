@@ -13,7 +13,15 @@ python Pythagorean.py
 python bisection.py
 ```
 
-Read the short source first: some examples define a function or class without calling it, while others print a result immediately.
+## Check your first run
+
+| Script | What to enter | What to look for |
+| --- | --- | --- |
+| [Pythagorean.py](../Pythagorean.py) | Enter `0`, `0`, `3`, `4` at the four prompts. | The distance between the two points prints as `5.0`. |
+| [gcd_lcm_fun.py](../gcd_lcm_fun.py) | Enter `12` then `18`. | The script prints `GCD is 6` and `LCM is 36.0`. The division in `lcm` produces a float. |
+| [count_substring.py](../count_substring.py) | Enter `banana`. | The dictionary contains `{'b': 1, 'a': 3, 'n': 2}`. Despite the filename, the loop counts individual characters. |
+
+[bisection.py](../bisection.py) runs without a prompt. To see the individual examples, run `python -m doctest -v bisection.py`. Two tests expect a `ValueError` because the endpoints have the same sign and neither is a root.
 
 ## Examples that need local changes or input
 
